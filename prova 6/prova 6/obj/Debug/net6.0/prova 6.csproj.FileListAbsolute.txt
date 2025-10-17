@@ -1,0 +1,15 @@
+D:\ana jullya\prova 6\prova 6\obj\Debug\net6.0\prova 6.csproj.AssemblyReference.cache
+D:\ana jullya\prova 6\prova 6\obj\Debug\net6.0\prova 6.GeneratedMSBuildEditorConfig.editorconfig
+D:\ana jullya\prova 6\prova 6\obj\Debug\net6.0\prova 6.AssemblyInfoInputs.cache
+D:\ana jullya\prova 6\prova 6\obj\Debug\net6.0\prova 6.AssemblyInfo.cs
+D:\ana jullya\prova 6\prova 6\obj\Debug\net6.0\prova 6.csproj.CoreCompileInputs.cache
+D:\ana jullya\prova 6\prova 6\bin\Debug\net6.0\prova 6.exe
+D:\ana jullya\prova 6\prova 6\bin\Debug\net6.0\prova 6.deps.json
+D:\ana jullya\prova 6\prova 6\bin\Debug\net6.0\prova 6.runtimeconfig.json
+D:\ana jullya\prova 6\prova 6\bin\Debug\net6.0\prova 6.dll
+D:\ana jullya\prova 6\prova 6\bin\Debug\net6.0\prova 6.pdb
+D:\ana jullya\prova 6\prova 6\obj\Debug\net6.0\prova 6.dll
+D:\ana jullya\prova 6\prova 6\obj\Debug\net6.0\refint\prova 6.dll
+D:\ana jullya\prova 6\prova 6\obj\Debug\net6.0\prova 6.pdb
+D:\ana jullya\prova 6\prova 6\obj\Debug\net6.0\prova 6.genruntimeconfig.cache
+D:\ana jullya\prova 6\prova 6\obj\Debug\net6.0\ref\prova 6.dll
